@@ -1,0 +1,6 @@
+{
+  "name": "Bank Sampah Banjarnegara — Edukasi Pilah Plastik & FASPOL",
+  "description": "Pusat edukasi interaktif Bank Sampah Banjarnegara (Desa Kasilib, Wanadadi) dengan mini-game pilah plastik, simulator reaktor FASPOL, detail bacaan kode polimer (PP, HDPE, LDPE, PET, PVC), dan glosarium istilah Petasol.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
